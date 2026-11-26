@@ -1,0 +1,15 @@
+{
+  "roles": {
+    "viewer": [
+      "login",
+      "admin_login",
+      "view_power"
+    ],
+    "operator": [
+      "login",
+      "admin_login",
+      "view_power",
+      "set_power"
+    ]
+  }
+}

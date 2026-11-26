@@ -1,0 +1,14 @@
+{
+  "event_types": {
+    "login_bruteforce": "ABNORMAL_LOGIN",
+    "offhour_login": "OFFHOUR_LOGIN",
+    "unauthorized_access": "UNAUTHORIZED_ACCESS",
+    "offboarded_access": "UNAUTHORIZED_ACCESS",
+    "repeated_deny": "UNAUTHORIZED_ACCESS",
+    "ioc_match": "MALICIOUS_IP",
+    "correlated_attack": "CORRELATED_ATTACK",
+    "login_bruteforce_ip": "ABNORMAL_LOGIN",
+    "login_bruteforce_fast": "ABNORMAL_LOGIN",
+    "login_injection": "ABNORMAL_LOGIN"
+  }
+}

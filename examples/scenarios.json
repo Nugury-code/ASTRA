@@ -1,0 +1,195 @@
+{
+  "notice": "Synthetic offline fixtures. Not production logs or evidence of firewall blocking. The 9–18 work-hours setting is a demo-only configuration; live filming settings are untouched.",
+  "scenarios": {
+    "bruteforce": {
+      "title": "브루트포스",
+      "logs": [
+        {
+          "time": "2026-10-26T02:14:44",
+          "user": "demo_active",
+          "role": "viewer",
+          "src_ip": "192.0.2.20",
+          "source": "offline-demo",
+          "target": "demo-resource",
+          "action": "login",
+          "result": "fail",
+          "detail": ""
+        },
+        {
+          "time": "2026-10-26T02:14:45",
+          "user": "demo_active",
+          "role": "viewer",
+          "src_ip": "192.0.2.20",
+          "source": "offline-demo",
+          "target": "demo-resource",
+          "action": "login",
+          "result": "fail",
+          "detail": ""
+        },
+        {
+          "time": "2026-10-26T02:14:46",
+          "user": "demo_active",
+          "role": "viewer",
+          "src_ip": "192.0.2.20",
+          "source": "offline-demo",
+          "target": "demo-resource",
+          "action": "login",
+          "result": "fail",
+          "detail": ""
+        },
+        {
+          "time": "2026-10-26T02:14:47",
+          "user": "demo_active",
+          "role": "viewer",
+          "src_ip": "192.0.2.20",
+          "source": "offline-demo",
+          "target": "demo-resource",
+          "action": "login",
+          "result": "fail",
+          "detail": ""
+        },
+        {
+          "time": "2026-10-26T02:14:48",
+          "user": "demo_active",
+          "role": "viewer",
+          "src_ip": "192.0.2.20",
+          "source": "offline-demo",
+          "target": "demo-resource",
+          "action": "login",
+          "result": "fail",
+          "detail": ""
+        }
+      ],
+      "expected": [
+        {
+          "rule": "login_bruteforce_fast",
+          "risk_score": 100
+        }
+      ]
+    },
+    "offboarded": {
+      "title": "퇴사자 계정 접근",
+      "logs": [
+        {
+          "time": "2026-10-26T02:14:48",
+          "user": "demo_retired",
+          "role": "viewer",
+          "src_ip": "192.0.2.20",
+          "source": "offline-demo",
+          "target": "demo-resource",
+          "action": "login",
+          "result": "success",
+          "detail": ""
+        }
+      ],
+      "expected": [
+        {
+          "rule": "offboarded_access",
+          "risk_score": 85,
+          "matched_rules": [
+            "offboarded_access",
+            "offhour_login"
+          ]
+        }
+      ]
+    },
+    "unauthorized": {
+      "title": "권한 밖 접근",
+      "logs": [
+        {
+          "time": "2026-10-26T02:14:48",
+          "user": "demo_active",
+          "role": "viewer",
+          "src_ip": "192.0.2.20",
+          "source": "offline-demo",
+          "target": "demo-resource",
+          "action": "set_power",
+          "result": "success",
+          "detail": ""
+        }
+      ],
+      "expected": [
+        {
+          "rule": "unauthorized_access",
+          "risk_score": 80
+        }
+      ]
+    },
+    "sql_injection": {
+      "title": "SQL Injection 입력 패턴",
+      "logs": [
+        {
+          "time": "2026-10-26T02:14:48",
+          "user": "demo_active",
+          "role": "viewer",
+          "src_ip": "192.0.2.20",
+          "source": "offline-demo",
+          "target": "demo-resource",
+          "action": "login",
+          "result": "fail",
+          "detail": "입력: demo_user' --"
+        }
+      ],
+      "expected": [
+        {
+          "rule": "login_injection",
+          "risk_score": 100
+        }
+      ]
+    },
+    "normal": {
+      "title": "정상 대조",
+      "logs": [
+        {
+          "time": "2026-10-26T10:00:00",
+          "user": "demo_active",
+          "role": "viewer",
+          "src_ip": "192.0.2.20",
+          "source": "offline-demo",
+          "target": "demo-resource",
+          "action": "login",
+          "result": "success",
+          "detail": ""
+        }
+      ],
+      "expected": []
+    },
+    "separate_accesses": {
+      "title": "서로 다른 접근의 분리",
+      "logs": [
+        {
+          "time": "2026-10-26T02:14:40",
+          "user": "demo_active",
+          "role": "viewer",
+          "src_ip": "192.0.2.20",
+          "source": "offline-demo",
+          "target": "demo-resource",
+          "action": "login",
+          "result": "success",
+          "detail": ""
+        },
+        {
+          "time": "2026-10-26T02:14:49",
+          "user": "demo_active",
+          "role": "viewer",
+          "src_ip": "192.0.2.20",
+          "source": "offline-demo",
+          "target": "demo-resource",
+          "action": "set_power",
+          "result": "success",
+          "detail": ""
+        }
+      ],
+      "expected": [
+        {
+          "rule": "offhour_login",
+          "risk_score": 15
+        },
+        {
+          "rule": "unauthorized_access",
+          "risk_score": 80
+        }
+      ]
+    }
+  }
+}

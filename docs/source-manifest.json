@@ -1,0 +1,71 @@
+{
+  "preserved_core_files": [
+    {
+      "path": "detection/normalize.py",
+      "sha256": "e0619e6963dff163b3fae409a7878552861f910b4ea4aaf8b71c0907de97402f",
+      "origin": "archived project source",
+      "changes": "UTF-8/LF and terminal newline only"
+    },
+    {
+      "path": "detection/scoring.py",
+      "sha256": "f88611613491dea118fe7511329776bef1b2c06a1b7a119c9b5e01ef7ef01734",
+      "origin": "archived project source",
+      "changes": "UTF-8/LF and terminal newline only"
+    },
+    {
+      "path": "detection/login_detection.py",
+      "sha256": "d3bab63a09a2c2631fbd1401808255e94b5fe4e50f153d19c5901327a55a4b79",
+      "origin": "archived project source",
+      "changes": "UTF-8/LF and terminal newline only"
+    },
+    {
+      "path": "detection/advanced_detection.py",
+      "sha256": "11e7e2e31c065bd9a82d3d56cc8cafec9d5920f8971302eec220d37226c70d32",
+      "origin": "archived project source",
+      "changes": "UTF-8/LF and terminal newline only"
+    },
+    {
+      "path": "detection/traffic_detection.py",
+      "sha256": "d3f8277e74ce1022ebaadabc1c076bbdd82efa06ec4fbb182ee530933d255e3b",
+      "origin": "archived project source",
+      "changes": "UTF-8/LF and terminal newline only"
+    },
+    {
+      "path": "detection/classify.py",
+      "sha256": "d5baed940c67da179b0ac1f25ccccf28548270d6639011a5204153167237eaa7",
+      "origin": "2026-11-25 approved same-access patch",
+      "changes": "UTF-8/LF and terminal newline only"
+    },
+    {
+      "path": "detection/correlation.py",
+      "sha256": "4d5fa3f78a05732aba77144133003920d6372ad5e96f3b40ba352eda7b6fc2e0",
+      "origin": "2026-11-25 approved same-access patch",
+      "changes": "UTF-8/LF and terminal newline only"
+    },
+    {
+      "path": "detection/pipeline.py",
+      "sha256": "f19c12863032748ef2eaabfeba32d23ec365fe4641452ea4a33635931d9ed9dc",
+      "origin": "archived project source",
+      "changes": "UTF-8/LF and terminal newline only"
+    },
+    {
+      "path": "detection/utils.py",
+      "sha256": "08685c39ec30591997acb03789e950ab267ae00fd922b373568631f106ab04b5",
+      "origin": "archived project source",
+      "changes": "UTF-8/LF and terminal newline only"
+    },
+    {
+      "path": "detection/pull_from_db.py",
+      "sha256": "96ac23bd14fc7157a40387ff3659617ed7da0c80bd6ed8b25c5597774d67770b",
+      "origin": "archived DB collector source; optional integration",
+      "changes": "UTF-8/LF and terminal newline only"
+    }
+  ],
+  "public_adapter": "detection/hr_source.py",
+  "added_for_reproduction": [
+    "scripts/run_demo.py",
+    "examples/scenarios.json",
+    "tests/test_detection.py"
+  ],
+  "runtime_snapshot": "Selected archived core plus approved classify/correlation patch; not a full live-VM export"
+}

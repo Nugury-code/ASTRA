@@ -1,0 +1,13 @@
+{
+  "chains": [
+    {
+      "name": "account_takeover",
+      "rules": [
+        "login_bruteforce",
+        "offhour_login",
+        "repeated_deny"
+      ],
+      "window_minutes": 30
+    }
+  ]
+}

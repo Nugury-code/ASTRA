@@ -1,0 +1,16 @@
+{
+  "priority_levels": [
+    {
+      "min": 70,
+      "priority": "HIGH"
+    },
+    {
+      "min": 30,
+      "priority": "MEDIUM"
+    },
+    {
+      "min": 0,
+      "priority": "LOW"
+    }
+  ]
+}

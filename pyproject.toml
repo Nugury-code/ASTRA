@@ -1,0 +1,6 @@
+[project]
+name = "astra-detection-portfolio"
+version = "1.0.0"
+description = "ASTRA detection-core portfolio and isolated offline reproduction"
+requires-python = ">=3.12"
+dependencies = ["pandas==3.0.1"]

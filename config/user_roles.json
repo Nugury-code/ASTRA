@@ -1,0 +1,10 @@
+{
+  "user_roles": {
+    "demo_active": [
+      "viewer"
+    ],
+    "demo_retired": [
+      "viewer"
+    ]
+  }
+}

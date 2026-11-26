@@ -1,0 +1,13 @@
+{
+  "weights": {
+    "ioc_match": 50,
+    "offboarded_access": 70,
+    "unauthorized_access": 80,
+    "repeated_deny": 30,
+    "login_bruteforce": 25,
+    "offhour_login": 15,
+    "login_bruteforce_ip": 100,
+    "login_bruteforce_fast": 100,
+    "login_injection": 100
+  }
+}

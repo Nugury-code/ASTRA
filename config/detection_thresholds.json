@@ -1,0 +1,31 @@
+{
+  "bruteforce": {
+    "threshold": 5,
+    "window_minutes": 10
+  },
+  "ip_bruteforce": {
+    "threshold": 5,
+    "window_minutes": 10
+  },
+  "bruteforce_fast": {
+    "threshold": 5,
+    "window_seconds": 5
+  },
+  "login_injection": {
+    "tokens": [
+      "'",
+      "#",
+      "--"
+    ],
+    "min_hits": 2
+  },
+  "repeated_deny": {
+    "threshold": 5,
+    "window_minutes": 10
+  },
+  "work_hours": {
+    "start": 9,
+    "end": 18
+  },
+  "offhour_exception_users": []
+}

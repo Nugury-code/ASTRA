@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="ASTRA, Python log detection and response integration portfolio">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#10261f"/><stop offset="1" stop-color="#263d30"/></linearGradient></defs>
+<rect width="1200" height="280" rx="22" fill="url(#g)"/>
+<circle cx="1080" cy="50" r="175" fill="#637c51" opacity=".12"/><circle cx="1125" cy="135" r="88" fill="none" stroke="#a9bc8d" opacity=".25"/>
+<text x="58" y="57" font-family="Arial,sans-serif" font-size="15" letter-spacing="3" fill="#c8d8b2">SKT ALEPH CAPSTONE · SELECTED DETECTION CORE</text>
+<text x="54" y="137" font-family="Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="-3" fill="#fbfcf5">ASTRA</text>
+<text x="58" y="179" font-family="Arial,'Malgun Gothic',sans-serif" font-size="24" fill="#d7e2ca">Python 로그 처리 · 이상행위 탐지 · VM 배포 · 대응 연계 검증</text>
+<g font-family="Arial,sans-serif" font-size="15" fill="#ecf3e3"><rect x="58" y="211" width="172" height="32" rx="16" fill="#ffffff12" stroke="#b1c69b55"/><text x="78" y="232">4 DEMONSTRATIONS</text><rect x="244" y="211" width="160" height="32" rx="16" fill="#ffffff12" stroke="#b1c69b55"/><text x="265" y="232">OFFLINE REPLAY</text><rect x="418" y="211" width="146" height="32" rx="16" fill="#ffffff12" stroke="#b1c69b55"/><text x="439" y="232">ROLE VERIFIED</text></g></svg>
