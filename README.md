@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/Nugury-code/ASTRA/actions/workflows/verify.yml"><img src="https://github.com/Nugury-code/ASTRA/actions/workflows/verify.yml/badge.svg" alt="탐지 코어 자동 검증"></a>
   <img src="https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python 3.12 이상">
-  <img src="https://img.shields.io/badge/SKT_ALEPH-4인_캡스톤-526844?style=flat-square" alt="SKT ALEPH 4인 캡스톤">
+  <img src="https://img.shields.io/badge/SKT_ALEPH-4_Person_Capstone-526844?style=flat-square" alt="SKT ALEPH 4인 캡스톤">
 </p>
 
 # ASTRA · 로그 기반 이상행위 탐지
